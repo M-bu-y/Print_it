@@ -1,0 +1,13 @@
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+
+# Éditeurs / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs et dépendances
+*.log
+node_modules/
+dist/

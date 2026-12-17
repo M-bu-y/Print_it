@@ -16,7 +16,7 @@ dépendance externe n'est requis pour exécuter le projet.
 
 ## 📸 Aperçu du projet
 
-![Aperçu du projet Print it!](project-preview.png):
+![Aperçu du projet Print it!](project-preview.png)
 
 ---
 
